@@ -20,45 +20,47 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
 :root{--bg:#0d1117;--surface:#161b22;--surface2:#21262d;--border:#30363d;--gold:#f0a500;--gold-dim:#c47f00;--ink:#e6edf3;--muted:#8b949e;--green:#3fb950;--radius:10px}
-html,body,.stApp,[data-testid="stAppViewContainer"]{background-color:var(--bg)!important;color:var(--ink)!important;font-family:'Inter',sans-serif!important}
+html,body,.stApp,[data-testid="stAppViewContainer"]{background-color:var(--bg)!important;color:var(--ink)!important;font-family:'Inter',sans-serif!important;font-size:18px!important}
 [data-testid="stMain"],section.main,.block-container{background-color:var(--bg)!important;padding-top:2rem!important}
 [data-testid="stSidebar"]{background-color:var(--surface)!important;border-right:1px solid var(--border)!important}
-[data-testid="stSidebar"] *{color:var(--ink)!important;font-family:'Inter',sans-serif!important}
-[data-testid="stSidebar"] [data-testid="stRadio"] label{font-size:1rem!important;padding:.55rem .8rem!important;border-radius:6px!important;cursor:pointer;transition:background .15s}
+[data-testid="stSidebar"] *{color:var(--ink)!important;font-family:'Inter',sans-serif!important;font-size:1.05rem!important}
+[data-testid="stSidebar"] [data-testid="stRadio"] label{font-size:1.1rem!important;padding:.7rem 1rem!important;border-radius:6px!important;cursor:pointer;transition:background .15s}
 [data-testid="stSidebar"] [data-testid="stRadio"] label:hover{background:var(--surface2)!important}
 h1,h2,h3,h4{font-family:'Inter',sans-serif!important;color:var(--ink)!important;letter-spacing:-.02em!important;line-height:1.1!important}
-.page-title{font-size:clamp(2.8rem,5vw,4.4rem);font-weight:900;color:var(--ink);line-height:1.05;margin:.5rem 0 1rem;letter-spacing:-.03em}
-.page-title .hl{color:var(--gold)}
-.section-label{font-family:'JetBrains Mono',monospace;font-size:.72rem;font-weight:500;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:.4rem}
-.section-title{font-size:2rem;font-weight:800;color:var(--ink);margin:.2rem 0 .6rem;letter-spacing:-.025em}
-.lead{font-size:1.05rem;color:var(--muted);line-height:1.7;max-width:620px;margin-bottom:2rem}
-.insight{font-size:.95rem;color:var(--muted);line-height:1.65;margin:.6rem 0 1.4rem;padding:.8rem 1rem;background:var(--surface);border-left:3px solid var(--gold);border-radius:0 6px 6px 0}
-.stat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.4rem 1.6rem}
-.stat-value{font-size:2.4rem;font-weight:800;color:var(--ink);line-height:1;margin-bottom:.3rem;letter-spacing:-.03em}
-.stat-label{font-size:.9rem;font-weight:600;color:var(--ink);margin-bottom:.15rem}
-.stat-sub{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-.movie-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.4rem;display:flex;align-items:center;gap:1.2rem;margin-bottom:.6rem;transition:border-color .15s}
+p,li,span,div{font-size:1rem}
+.page-title{font-size:clamp(2.8rem,5vw,4.4rem);font-weight:900;color:var(--ink);line-height:1.15;margin:.5rem 0 1rem;letter-spacing:-.03em}
+.page-title .hl{color:var(--gold);font-size:clamp(2.8rem,5vw,4.4rem)!important;font-weight:900!important}
+.section-label{font-family:'JetBrains Mono',monospace;font-size:1rem;font-weight:600;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:.5rem}
+.section-title{font-size:2.4rem;font-weight:800;color:var(--ink);margin:.2rem 0 .8rem;letter-spacing:-.025em}
+.lead{font-size:1.25rem;color:var(--muted);line-height:1.8;max-width:720px;margin-bottom:2rem}
+.insight{font-size:1.15rem;color:var(--muted);line-height:1.8;margin:.8rem 0 1.6rem;padding:1.1rem 1.4rem;background:var(--surface);border-left:4px solid var(--gold);border-radius:0 6px 6px 0}
+.stat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.6rem 1.8rem}
+.stat-value{font-size:3rem;font-weight:800;color:var(--ink);line-height:1;margin-bottom:.4rem;letter-spacing:-.03em}
+.stat-label{font-size:1.15rem;font-weight:600;color:var(--ink);margin-bottom:.2rem}
+.stat-sub{font-family:'JetBrains Mono',monospace;font-size:.95rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.movie-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:1.3rem 1.6rem;display:flex;align-items:center;gap:1.4rem;margin-bottom:.7rem;transition:border-color .15s}
 .movie-card:hover{border-color:var(--gold)}
-.movie-rank{font-family:'JetBrains Mono',monospace;font-size:1.5rem;font-weight:700;color:var(--gold);min-width:2.4rem;text-align:center}
+.movie-rank{font-family:'JetBrains Mono',monospace;font-size:1.8rem;font-weight:700;color:var(--gold);min-width:2.8rem;text-align:center}
 .movie-info{flex:1}
-.movie-title{font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:.25rem}
-.movie-meta{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-.movie-score{font-family:'JetBrains Mono',monospace;font-size:1.3rem;font-weight:700;color:var(--gold);text-align:right;min-width:4rem}
-.score-label{font-family:'JetBrains Mono',monospace;font-size:.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;text-align:right}
+.movie-title{font-size:1.3rem;font-weight:700;color:var(--ink);margin-bottom:.3rem}
+.movie-meta{font-family:'JetBrains Mono',monospace;font-size:.95rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.movie-score{font-family:'JetBrains Mono',monospace;font-size:1.6rem;font-weight:700;color:var(--gold);text-align:right;min-width:4rem}
+.score-label{font-family:'JetBrains Mono',monospace;font-size:.9rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;text-align:right}
 .divider{height:1px;background:var(--border);margin:2.5rem 0}
-[data-testid="stMetricValue"]{font-size:2.2rem!important;font-weight:800!important;color:var(--ink)!important}
-[data-testid="stMetricLabel"]{font-size:.95rem!important;font-weight:600!important;color:var(--ink)!important}
-[data-testid="stWidgetLabel"] p,label[data-testid="stWidgetLabel"]{font-size:1rem!important;font-weight:600!important;color:var(--ink)!important}
-[data-testid="stSelectbox"]>div>div{background:var(--surface2)!important;border:1px solid var(--border)!important;color:var(--ink)!important;font-size:1rem!important;border-radius:6px!important}
-[data-testid="stSegmentedControl"] button{font-size:.95rem!important;font-weight:600!important}
+[data-testid="stMetricValue"]{font-size:2.6rem!important;font-weight:800!important;color:var(--ink)!important}
+[data-testid="stMetricLabel"]{font-size:1.15rem!important;font-weight:600!important;color:var(--ink)!important}
+[data-testid="stWidgetLabel"] p,label[data-testid="stWidgetLabel"]{font-size:1.15rem!important;font-weight:600!important;color:var(--ink)!important}
+[data-testid="stSelectbox"]>div>div{background:var(--surface2)!important;border:1px solid var(--border)!important;color:var(--ink)!important;font-size:1.15rem!important;border-radius:6px!important}
+[data-testid="stSegmentedControl"] button{font-size:1.1rem!important;font-weight:600!important}
 [data-testid="stDataFrame"]{border:1px solid var(--border)!important;border-radius:var(--radius)!important}
+[data-testid="stDataFrame"] *{font-size:1rem!important}
 [data-testid="stExpander"]{border:1px solid var(--border)!important;border-radius:var(--radius)!important;background:var(--surface)!important}
-[data-testid="stExpander"] summary{font-size:1rem!important;font-weight:600!important;color:var(--ink)!important}
-[data-testid="stAlert"]{border-radius:var(--radius)!important;font-size:1rem!important}
-[data-testid="stCaptionContainer"] p{font-size:.9rem!important;color:var(--muted)!important;line-height:1.6!important}
+[data-testid="stExpander"] summary{font-size:1.15rem!important;font-weight:600!important;color:var(--ink)!important}
+[data-testid="stAlert"]{border-radius:var(--radius)!important;font-size:1.15rem!important}
+[data-testid="stCaptionContainer"] p{font-size:1.05rem!important;color:var(--muted)!important;line-height:1.7!important}
 [data-testid="stVegaLiteChart"]{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important;padding:.5rem!important}
 [data-testid="stVerticalBlockBorderWrapper"]>div{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:var(--radius)!important}
-.stButton>button{background:var(--gold)!important;color:#0d1117!important;font-weight:700!important;font-size:1rem!important;border:none!important;border-radius:6px!important;padding:.55rem 1.4rem!important}
+.stButton>button{background:var(--gold)!important;color:#0d1117!important;font-weight:700!important;font-size:1.15rem!important;border:none!important;border-radius:6px!important;padding:.7rem 1.6rem!important}
 .stButton>button:hover{background:var(--gold-dim)!important}
 </style>
 """, unsafe_allow_html=True)
@@ -77,18 +79,18 @@ USER_COLS  = ["user_id","age","gender","occupation","zip_code"]
 # ── ML-100K loader (mirrors Contentbased.ipynb exactly) ────────────────────────
 @st.cache_data
 def load_ml100k():
-    base = Path(__file__).parent / "ml-100k"
-    if not base.exists():
+    base = next((p for p in [
+        Path(__file__).parent / "ml-100k",
+        Path(__file__).parent / "notebooks" / "ml-100k",
+    ] if p.exists()), None)
+    if base is None:
         return None, None, None
-    try:
-        movies  = pd.read_csv(base/"u.item", sep="|", encoding="latin-1", header=None, names=MOVIE_COLS)
-        ratings = pd.read_csv(base/"u.data",  sep="\t", names=["user_id","movie_id","rating","timestamp"])
-        users   = pd.read_csv(base/"u.user",  sep="|",  names=USER_COLS)
-        movies["year"] = movies["title"].str.extract(r"\((\d{4})\)").astype(float)
-        movies["genre_count"] = movies[GENRE_COLS].sum(axis=1)
-        return movies, ratings, users
-    except Exception:
-        return None, None, None
+    movies  = pd.read_csv(base/"u.item", sep="|", encoding="latin-1", header=None, names=MOVIE_COLS)
+    ratings = pd.read_csv(base/"u.data",  sep="\t", names=["user_id","movie_id","rating","timestamp"])
+    users   = pd.read_csv(base/"u.user",  sep="|",  names=USER_COLS)
+    movies["year"] = movies["title"].str.extract(r"\((\d{4})\)").astype(float)
+    movies["genre_count"] = movies[GENRE_COLS].sum(axis=1)
+    return movies, ratings, users
 
 
 # ── Demo data loader ────────────────────────────────────────────────────────────
@@ -213,27 +215,35 @@ def page_dashboard(movies, ratings, demo):
     st.markdown("<div class='section-label'>OVERVIEW · 01</div>", unsafe_allow_html=True)
     st.markdown("""
     <div class='page-title'>
-        Great recommendations<br>
+        Great recommendations<br><br>
         <span class='hl'>start with data.</span>
     </div>""", unsafe_allow_html=True)
     st.markdown("<p class='lead'>A workspace for understanding your catalog, testing recommendation strategies, and finding where your models need work.</p>", unsafe_allow_html=True)
 
     if demo:
-        st.info("Running on a sample catalog. Drop your own ratings CSV into `data/data.txt` to connect real data.", icon="ℹ️")
+        st.warning("ML-100K not found — showing sample data. Place the `ml-100k/` folder next to `app.py` or inside `notebooks/`.", icon="⚠️")
 
     stat_cards(ratings, movies)
     st.markdown("<div class='divider'></div>", unsafe_allow_html=True)
 
-    st.markdown("<div class='section-title'>Signal overview</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'>Rating distribution</div>", unsafe_allow_html=True)
+    st.markdown("<p class='lead' style='margin-bottom:.8rem'>How users rate movies — skews positive with 4-star as the most common value.</p>", unsafe_allow_html=True)
     left, right = st.columns([1.4, 1], gap="large")
     with left:
         trend = ratings.groupby("rating").size().reindex([1,2,3,4,5], fill_value=0)
-        st.bar_chart(trend, height=260, color="#f0a500")
-        st.caption("Rating distribution across all users")
+        st.bar_chart(trend, height=300, color="#f0a500")
+        st.caption("Count of each star rating (1–5) across all 100,000 ratings")
     with right:
-        genre_counts = movies["genres"].value_counts().rename_axis("Genre").to_frame("Titles")
-        st.dataframe(genre_counts, height=260, use_container_width=True)
-        st.caption("Catalog balance by genre")
+        if "genres" in movies.columns:
+            genre_col = "genres"
+        else:
+            genre_col = next((c for c in GENRE_COLS if c in movies.columns), None)
+        if genre_col:
+            genre_counts = movies[genre_col].value_counts().rename_axis("Genre").to_frame("Titles")
+        else:
+            genre_counts = movies[GENRE_COLS].sum().sort_values(ascending=False).rename("Titles").to_frame()
+        st.dataframe(genre_counts, height=300, use_container_width=True)
+        st.caption("Number of titles per genre in the catalog")
 
 
 # ── Page: Data Explorer (mirrors EDA notebook with ML-100K) ───────────────────
@@ -506,17 +516,21 @@ def page_cold_start(movies, ratings):
 
 # ── Sidebar + routing ──────────────────────────────────────────────────────────
 def main() -> None:
-    movies, ratings, demo = load_demo()
+    ml_movies, ml_ratings, ml_users = load_ml100k()
+    if ml_movies is not None:
+        movies, ratings, demo = ml_movies, ml_ratings, False
+    else:
+        movies, ratings, demo = load_demo()
 
     with st.sidebar:
         st.markdown("""
         <div style='padding:1.2rem 0 .4rem'>
-            <div style='font-family:Inter;font-size:1.6rem;font-weight:900;
+            <div style='font-family:Inter;font-size:1.8rem;font-weight:900;
                         letter-spacing:-.04em;color:#e6edf3;line-height:1'>
                 CINE<span style='color:#f0a500'>SCOPE</span>
             </div>
-            <div style='font-family:JetBrains Mono,monospace;font-size:.68rem;
-                        letter-spacing:.12em;color:#8b949e;margin-top:.4rem;
+            <div style='font-family:JetBrains Mono,monospace;font-size:.85rem;
+                        letter-spacing:.12em;color:#8b949e;margin-top:.5rem;
                         text-transform:uppercase'>
                 Recommender Lab
             </div>
@@ -541,15 +555,15 @@ def main() -> None:
 
         st.markdown("<div style='height:1px;background:#30363d;margin:1.4rem 0 1rem'></div>", unsafe_allow_html=True)
         st.markdown(f"""
-        <div style='font-family:JetBrains Mono,monospace;font-size:.72rem;
+        <div style='font-family:JetBrains Mono,monospace;font-size:.9rem;
                     color:#8b949e;text-transform:uppercase;letter-spacing:.08em'>
             Status
         </div>
-        <div style='font-size:.9rem;color:#e6edf3;margin:.4rem 0 .2rem'>
+        <div style='font-size:1.05rem;color:#e6edf3;margin:.4rem 0 .2rem'>
             <span style='color:#3fb950'>●</span>&nbsp; Ready
         </div>
-        <div style='font-family:JetBrains Mono,monospace;font-size:.68rem;color:#8b949e'>
-            {'Sample catalog' if demo else 'Connected catalog'}
+        <div style='font-family:JetBrains Mono,monospace;font-size:.85rem;color:#8b949e'>
+            {'Sample catalog' if demo else 'ML-100K · 943 users · 1682 movies'}
         </div>
         """, unsafe_allow_html=True)
 
